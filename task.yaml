@@ -1,0 +1,45 @@
+*artifacts = # output paths the verifier reads (above-fold 1 per line)
+
+# --- Task details ---
+name: # lowercase_snake_case
+description: # one line summary of task
+
+# --- Fixed for this dataset: Leave as-is ---
+category: "..."             # assigned by the Dynamic team
+subcategories: ["..."]     # pre-seeded by the Dynamic team
+
+# --- You fill these in ---
+model_tested: "..."         # type: snake_case
+agent_tested: "..."         # type: snake_case
+task_objective: "..."       # type: string
+difficulty_explanation: "..." # type: string
+
+# --- Metadata ---
+artifact_type: "..."        # Array of lowercase_snake_case
+                            # labels (e.g. "implement",
+                            # "configuration_flow",
+                            # "testing").
+expert_time_estimate_hours: # 0.5 to 100
+
+# --- Solution & Verification ---
+solution_explanation: "..." # high-level approach
+verification_explanation: "..." # how verifier works
+
+# --- Verification settings ---
+verifier:
+  timeout_sec: 120.0        # Relax for slow test suites
+  environment_mode: "..."   # e.g. "docker" / "conda"
+
+# --- Advanced settings ---
+# Relax for hard tasks
+agent:
+  timeout_sec: 120.0        # Relax for hard tasks
+
+environment:
+  build_timeout_sec: 600.0  # Max Docker build seconds
+  cpus: 4                   # Increase resource limits only
+  memory_gb: 16.0           # if build / test fails or
+  storage_gb: 30.0          # runs out of memory/disk
+  gui: false
+  allow_internet: false     # Set true ONLY if tests require it
+  mcp_servers: []
