@@ -1,3 +1,5 @@
 #!/bin/bash
 set -e
-echo "Solution script executed"
+
+# Use relative path so it runs smoothly locally in Termux
+python3 solution/solve.py
